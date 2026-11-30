@@ -1,0 +1,10 @@
+# Swift build output
+.build/
+*.xcodeproj/
+.swiftpm/
+
+# Hook build output and log
+hook/build/
+
+# macOS
+.DS_Store
