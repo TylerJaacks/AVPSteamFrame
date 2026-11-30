@@ -14,12 +14,6 @@ instead of on a laptop screen.
 It needs no app on the headset: the Frame's browser opens a page served by
 the Mac.
 
-> **Status.** Everything on the Mac side is tested from a desktop browser:
-> video, stereo pairs, click input and head-pose injection. The headset view
-> has not yet been run on a real Steam Frame. Stereo and head tracking use
-> private simulator internals, verified on the visionOS 27.2 simulator; the
-> 27.3 simulator also loads the hook and streams stereo.
-
 ## Quick start
 
 On the Mac, with Xcode and a visionOS simulator installed:
